@@ -50,7 +50,7 @@
 
 <h2>İzinler</h2>
 <ul>
-  <li><b>Konum:</b> Haritada gerçek konumunu göstermek ve Android'in sahte konum hizmeti için gereklidir. Konumun hiçbir yere gönderilmez.</li>
+  <li><b>Yaklaşık konum:</b> Android'in sahte konum hizmetini ve konum simülasyonunu sürdüren ön plan hizmetini kullanabilmek için gereklidir. 1.0.8 sürümünden itibaren uygulama tam (hassas) konum izni istemez. Uygulama gerçek konumunu okumaz; konumun hiçbir yere gönderilmez.</li>
   <li><b>Bildirim:</b> Konum değiştirilirken ve uygulama kapatıldığında uyarı göstermek için.</li>
   <li><b>Ön plan hizmeti:</b> Başlattığın simülasyonun arka planda sürmesi için.</li>
 </ul>
@@ -101,7 +101,7 @@
 
 <h2>Permissions</h2>
 <ul>
-  <li><b>Location:</b> to show your real position on the map and to use Android's mock location service. Your location is never sent anywhere.</li>
+  <li><b>Approximate location:</b> required to use Android's mock location service and the foreground service that keeps a simulation running. Starting with version 1.0.8 the app does not ask for precise location. The app does not read your real location, and your location is never sent anywhere.</li>
   <li><b>Notifications:</b> to show status while simulating and a warning if you close the app.</li>
   <li><b>Foreground service:</b> so a simulation you start keeps running in the background.</li>
 </ul>
